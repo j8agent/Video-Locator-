@@ -3,6 +3,9 @@
 适用于 Chrome 和 Microsoft Edge 的浏览器扩展。打开视频网页后，可以在弹窗或侧边栏里核对当前播放的作品、预览不同清晰度的画面，并保存有权下载的视频文件。
 
 **当前版本 v1.17.0**　·　Manifest V3　·　[完整使用说明](./使用说明.md)
+## 预览
+<img width="590" height="613" alt="image" src="https://github.com/user-attachments/assets/e16cf3ac-435d-403a-b92d-f0ef037f95c2" /><img width="449" height="1169" alt="image" src="https://github.com/user-attachments/assets/7932fd1f-b21e-41d9-8086-611925cd2112" />
+
 
 ## 安装
 
