@@ -7,7 +7,6 @@
 ## 预览
 
 <p align="center">
-  <img src="第一张图片链接" width="49%" />
 
 <img width="49%"  alt="image" src="https://github.com/user-attachments/assets/e16cf3ac-435d-403a-b92d-f0ef037f95c2" />
 <img width="49%" alt="image" src="https://github.com/user-attachments/assets/7932fd1f-b21e-41d9-8086-611925cd2112" />
